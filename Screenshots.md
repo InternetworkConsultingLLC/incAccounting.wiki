@@ -1,5 +1,9 @@
 The following are screenshot of the application.
 
+# Document (Invoice/Quote/Order/Credit)
+![Document](https://www.internetworkconsulting.net/incaccounting/document.png)
+# Bank Deposit
+![Payroll Check](https://www.internetworkconsulting.net/incaccounting/payroll-check.png)
 # Bank Deposit
 ![Bank Deposit](https://www.internetworkconsulting.net/incaccounting/bank-deposit.png)
 # Change Password
