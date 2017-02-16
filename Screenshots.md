@@ -5,7 +5,7 @@ The following are screenshot of the application.
 # Change Password
 ![Change Password](https://www.internetworkconsulting.net/incaccounting/change-password.png)
 # Document Type
-![Document Type](https://www.internetworkconsulting.net/incaccounting/document type.png)
+![Document Type](https://www.internetworkconsulting.net/incaccounting/document-type.png)
 # Log
 ![Log](https://www.internetworkconsulting.net/incaccounting/log.png)
 # Menu
