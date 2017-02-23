@@ -1,6 +1,7 @@
 incAccounting is a work in progress.  The following are the short term objectives:
 
 * Inventory Costing (FIFO)
+* Serialization
 * Check Register Style Entry
 * OFX Import
 * Trial Balance Report
@@ -15,5 +16,6 @@ incAccounting is a work in progress.  The following are the short term objective
 
 Long term objectives include:
 
-* Unit conversions
+* Unit Conversions
 * Federal Tax Calculations
+* Smart List
