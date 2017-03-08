@@ -13,6 +13,7 @@ incAccounting is a work in progress.  The following are the short term objective
 * Payroll History Report
 * Taxable Sales Report
 * Inventory Valuations Report
+* Report Filter Default to GET Values
 
 Long term objectives include:
 
