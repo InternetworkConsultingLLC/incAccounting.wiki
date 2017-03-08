@@ -14,6 +14,8 @@ incAccounting is a work in progress.  The following are the short term objective
 * Taxable Sales Report
 * Inventory Valuations Report
 * Report Filter Default to GET Values
+* Payments need auto numbering
+* Payment uniqueness of numbers to type of payment and their number to contact and payment type.
 
 Long term objectives include:
 
